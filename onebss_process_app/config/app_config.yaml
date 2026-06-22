@@ -1,0 +1,41 @@
+app:
+  title: "OneBSS Process App"
+  subtitle: "Sổ tay quy trình thao tác OneBSS"
+  version: "1.0.0"
+  page_icon: "📘"
+
+paths:
+  excel_file: "data/onebss_workflows.xlsx"
+  sqlite_db: "data/onebss_app.db"
+  screenshots_dir: "assets/screenshots"
+
+ui:
+  default_page: "Danh sách quy trình"
+  rows_per_table: 200
+  show_raw_reference: true
+  enable_checklist_sessions: true
+
+labels:
+  process_id: "Mã quy trình"
+  process_name: "Tên quy trình"
+  business_name: "Tên theo tình huống thực tế"
+  group: "Nhóm nghiệp vụ"
+  onebss_path: "Đường dẫn OneBSS"
+  priority: "Mức độ ưu tiên"
+  status: "Trạng thái chuẩn hóa"
+
+workflow_groups:
+  - "Tất cả"
+  - "Lập hợp đồng"
+  - "Tra cứu"
+  - "Tra cứu CCBS"
+  - "Xử lý thuê bao"
+  - "Quản lý DB"
+  - "Trả trước"
+  - "Khác"
+
+checklist_statuses:
+  - "Chưa làm"
+  - "Đang làm"
+  - "Đã hoàn thành"
+  - "Gặp lỗi"
